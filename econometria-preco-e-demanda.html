@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="claude:viewport-fit-sides" content="cover">
+<title>Quando preço e procura mudam juntos | MERCADO·OS</title>
+<meta name="description" content="Se o preço muda justamente quando a procura já ia mudar, a comparação simples entre vendas e preço mistura as duas coisas. Na econometria, esse problema se chama endogeneidade do preço.">
+<meta property="og:title" content="Quando preço e procura mudam juntos | MERCADO·OS">
+<meta property="og:description" content="Se o preço muda justamente quando a procura já ia mudar, a comparação simples entre vendas e preço mistura as duas coisas. Na econometria, esse problema se chama endogeneidade do preço.">
+<meta property="og:type" content="website">
+<meta property="og:image" content="https://wilsonlgomesj.github.io/mercado-os/assets/og.png">
+<meta name="theme-color" content="#1F58A5">
+<link rel="canonical" href="https://wilsonlgomesj.github.io/mercado-os/econometria-preco-e-demanda.html">
+<meta property="og:url" content="https://wilsonlgomesj.github.io/mercado-os/econometria-preco-e-demanda.html">
+<link rel="icon" href="assets/favicon.png">
+<link rel="stylesheet" href="assets/site.css">
+</head>
+<body>
+<a class="skip" href="#conteudo">Pular para o conteúdo</a>
+<header class="top">
+  <div class="in">
+    <a class="sig" href="index.html" aria-label="MERCADO·OS, início"><img src="assets/monograma.png" alt="" width="38" height="38"><span>MERCADO·OS</span></a>
+    <button class="menu" id="menuBtn" aria-expanded="false" aria-controls="menu">Menu</button>
+    <nav class="nav" id="menu" aria-label="Principal"><a href="produto.html">Produto</a><a href="na-pratica.html">Na prática</a><a href="econometria.html" aria-current="page">Econometria</a><a href="conteudos.html">Conteúdos</a><a href="ciencia.html">Ciência</a><a href="duvidas.html">Dúvidas</a><a class="btn pri" href="#demonstracao">Pedir demonstração</a></nav>
+  </div>
+</header>
+<main id="conteudo">
+<section class="band tight"><div class="wrap longart">
+  <div class="la-top"><nav class="crumbs" aria-label="Trilha"><a href="econometria.html">Econometria</a> › Artigos</nav><span class="eyebrow">Artigo · leitura de 3 minutos</span><h1>Quando preço e procura mudam juntos</h1><p class="lead">Se o preço muda justamente quando a procura já ia mudar, a comparação simples entre vendas e preço mistura as duas coisas. Na econometria, esse problema se chama endogeneidade do preço.</p>
+  <div class="pills"><a class="pill" href="conteudos.html#artigos">Artigos de econometria</a><a class="pill" href="conteudos.html#dados">Dados e evidência</a><span class="pill">Exemplos com dados sintéticos</span></div></div>
+  <aside class="la-side"><div class="stick"><div class="boxed"><p class="eyebrow">Em resumo</p><ul><li>Preço baixo na semana de pico não mostra, sozinho, o efeito do preço.</li><li>O erro pode ir para os dois lados, conforme o motivo da mudança de preço.</li><li>Registrar por que o preço mudou é o que permite qualquer análise posterior.</li></ul></div>
+  <nav class="toc" aria-label="Neste artigo"><p class="eyebrow">Neste artigo</p><ol><li><a href="#engano">Por que a comparação simples engana</a></li><li><a href="#estudos">O que os estudos mostram</a></li><li><a href="#como-tratar">Como a econometria trata o problema</a></li><li><a href="#na-loja">Como usar na loja</a></li><li><a href="#fontes">Fontes</a></li></ol></nav></div></aside>
+  <article class="la-body prose-long"><h2 id="engano">Por que a comparação simples engana</h2><p>Em dezembro, o panetone entra em oferta na mesma semana em que a procura dispara. A quantidade é alta e o preço é baixo. Quanto disso é preço e quanto é Natal? Os dados da semana, sozinhos, não respondem.</p><div class="boxed calcbox"><p class="eyebrow">Panetone 500 g · dados sintéticos</p><ol><li>Semana comum de novembro: R$ 30,00 e 40 unidades.</li><li>Semana do Natal, com 10% de desconto (R$ 27,00): 160 unidades.</li><li>Leitura simples: (160 − 40) ÷ 40 = +300% com −10% de preço, uma “elasticidade” de −30.</li><li>Mas, em anos anteriores, a semana do Natal vendeu cerca de 140 unidades sem desconto.</li><li>Comparando com essa referência: (160 − 140) ÷ 140 ≈ +14%, ou cerca de −1,4.</li></ol><p class="cres">A diferença entre −30 e −1,4 é o Natal, não o preço.</p></div><h2 id="estudos">O que os estudos mostram</h2><p>Numa rede de supermercados de Chicago, Chevalier, Kashyap e Rossi observaram que os preços tendiam a cair nos picos sazonais de demanda. Quando isso acontece, a leitura simples tende a atribuir ao preço o que é da época.</p><aside class="study" aria-label="Estudo: Chevalier, Kashyap e Rossi (2003)"><p class="st-h"><b>Chevalier, Kashyap e Rossi (2003)</b><span>Preço e sazonalidade</span></p><dl><div><dt>Contexto</dt><dd>Sete anos e meio de preços de varejo e atacado de uma rede de supermercados de Chicago.</dd></div><div><dt>O que encontrou</dt><dd>Os preços tendiam a cair nos picos sazonais de demanda dos produtos.</dd></div><div><dt>Limite</dt><dd>Uma rede, em outro país e período. Não é regra para todo o varejo.</dd></div></dl><p class="st-l"><a href="https://doi.org/10.1257/000282803321455142" target="_blank" rel="noopener">Abrir a fonte</a></p></aside><p>O erro também pode ir no sentido contrário. Quando o preço sobe porque a procura está alta, a leitura simples subestima a resposta ao preço. Na meta-análise de Bijmolt, van Heerde e Pieters, estudos que trataram a endogeneidade encontraram elasticidades maiores em magnitude.</p><aside class="study" aria-label="Estudo: Bijmolt, van Heerde e Pieters (2005)"><p class="st-h"><b>Bijmolt, van Heerde e Pieters (2005)</b><span>Elasticidade</span></p><dl><div><dt>Contexto</dt><dd>Meta-análise de 1.851 elasticidades-preço publicadas em 81 estudos.</dd></div><div><dt>O que encontrou</dt><dd>A elasticidade média foi de −2,62. Estudos que tratam a endogeneidade do preço encontraram valores maiores em magnitude, e as elasticidades de vendas cresceram em magnitude ao longo de quatro décadas.</dd></div><div><dt>Limite</dt><dd>É uma média entre produtos, mercados e métodos. Não é a elasticidade de um item da sua loja.</dd></div></dl><p class="st-l"><a href="https://doi.org/10.1509/jmkr.42.2.141.62296" target="_blank" rel="noopener">Abrir a fonte</a></p></aside><h2 id="como-tratar">Como a econometria trata o problema</h2><ul><li>Controles: incluir calendário, feriados, exposição e outras ações do período.</li><li>Variações de preço não ligadas à procura: mudanças de custo do fornecedor, por exemplo. Elas ajudam só se não tiverem relação com a demanda, o que precisa ser argumentado.</li><li>Comparações planejadas: alternar preços entre lojas ou semanas comparáveis.</li></ul><p>Nenhuma dessas saídas é automática. Cada uma depende de hipóteses que precisam ser explicitadas e conferidas.</p><h2 id="na-loja">Como usar na loja</h2><ol><li>Registre o motivo de cada mudança de preço: custo, concorrente, oferta, sazonalidade.</li><li>Não compare semana de pico com semana comum.</li><li>Ao comparar com o ano anterior, confira os dias da semana e os feriados.</li><li>Desconfie de respostas ao preço grandes demais em semanas especiais.</li></ol><p class="pnote"><b>No MERCADO·OS.</b> O MERCADO·OS não estima elasticidade nem corrige endogeneidade. Registrar o contexto de cada variação de preço é o que torna possível qualquer análise posterior.</p>
+  <h2 id="fontes">Fontes</h2><ul class="refs"><li>Chevalier, Kashyap e Rossi (2003). Why Don’t Prices Rise During Periods of Peak Demand? Evidence from Scanner Data. American Economic Review, 93(1), 15–37. <a href="https://doi.org/10.1257/000282803321455142" target="_blank" rel="noopener">https://doi.org/10.1257/000282803321455142</a></li><li>Bijmolt, van Heerde e Pieters (2005). New Empirical Generalizations on the Determinants of Price Elasticity. Journal of Marketing Research, 42(2), 141–156. <a href="https://doi.org/10.1509/jmkr.42.2.141.62296" target="_blank" rel="noopener">https://doi.org/10.1509/jmkr.42.2.141.62296</a></li><li>Kaye e Freedman (2011). Reference Guide on Statistics. Reference Manual on Scientific Evidence, 3ª edição. <a href="https://doi.org/10.17226/13163" target="_blank" rel="noopener">https://doi.org/10.17226/13163</a></li></ul>
+  <p class="muted small">Conteúdo educativo. Os estudos citados têm contexto próprio e nenhum foi realizado com o MERCADO·OS. Os exemplos numéricos usam dados sintéticos.</p>
+  <nav class="serienav" aria-label="Artigos de econometria"><a href="econometria-diferencas-em-diferencas.html"><span>← Artigo anterior</span><b>Diferenças em diferenças: comparar com quem não fez a ação</b></a><a class="nx" href="econometria-lucro-da-promocao.html"><span>Próximo artigo →</span><b>A promoção deu lucro para a loja?</b></a></nav></article>
+</div></section>
+<section class="band tight sky related" aria-labelledby="h-rel"><div class="wrap"><h2 id="h-rel">Para continuar</h2><ul class="lib" style="list-style:none;padding:0"><li class="item" data-tema="campanhas" data-serie="econometria"><a href="conteudo-e02.html"><span class="th"><img src="assets/t/e02.jpg" alt="" loading="lazy" width="360" height="450"><span class="fmt">Carrossel · 6 telas</span></span><span class="se">Econometria na gôndola</span><b>Foi o desconto ou a semana de pagamento?</b><p>Quando várias coisas mudam juntas, a explicação fica mais difícil.</p></a></li><li class="item" data-tema="margem" data-serie="econometria"><a href="conteudo-e01.html"><span class="th"><img src="assets/t/e01.jpg" alt="" loading="lazy" width="360" height="450"><span class="fmt">Carrossel · 6 telas</span></span><span class="se">Econometria na gôndola</span><b>O preço cai 5%. E a quantidade?</b><p>Elasticidade é uma forma de descrever a sensibilidade da quantidade ao preço.</p></a></li><li class="item" data-tema="campanhas" data-serie="dezembro"><a href="conteudo-d05.html"><span class="th"><img src="assets/t/d05.jpg" alt="" loading="lazy" width="360" height="450"><span class="fmt">Carrossel · 4 telas</span></span><span class="se">Dezembro 2026</span><b>Compare ocasiões, não apenas datas</b><p>Comparar dezembro com dezembro parece simples, mas as datas não caem nos mesmos dias.</p></a></li></ul></div></section>
+<section class="band demo" id="demonstracao" aria-labelledby="h-demo">
+  <div class="wrap in">
+    <div>
+      <h2 id="h-demo">Veja o MERCADO·OS aplicado à rotina da loja.</h2>
+      <p style="margin-top:16px">Na demonstração, você acompanha o fluxo completo e vê a evidência por trás de cada análise, com suas limitações. Para combinar, envie uma mensagem com:</p>
+      <ul><li>seu nome e sua função;</li><li>quantas lojas fazem parte da operação;</li><li>duas opções de dia e horário.</li></ul>
+    </div>
+    <div>
+      <a class="btn" href="https://www.instagram.com/mercado.os/" target="_blank" rel="noopener">Enviar mensagem no Instagram</a>
+      <p class="handle">@mercado.os</p>
+      <p style="font-size:15px;margin-top:6px">O link abre o perfil no Instagram. Toque em “Enviar mensagem”. Não é preciso enviar dados de clientes nem arquivos da operação.</p>
+    </div>
+  </div>
+</section>
+</main>
+<footer class="band" style="padding-block:40px">
+  <div class="wrap in">
+    <div>
+      <a class="sig" href="index.html"><img src="assets/monograma.png" alt="" width="38" height="38"><span>MERCADO·OS</span></a>
+      <small>Inteligência comercial para supermercados. Telas da demonstração e exemplos com dados sintéticos. Imagens geradas por IA são identificadas nas peças.</small>
+    </div>
+    <nav aria-label="Rodapé"><a href="index.html">Início</a><a href="produto.html">Produto</a><a href="na-pratica.html">Na prática</a><a href="econometria.html">Econometria</a><a href="conteudos.html">Conteúdos</a><a href="ciencia.html">Ciência</a><a href="duvidas.html">Dúvidas</a><a href="https://www.instagram.com/mercado.os/" target="_blank" rel="noopener">Instagram @mercado.os</a></nav>
+  </div>
+</footer>
+<script src="assets/site.js"></script>
+</body>
+</html>
